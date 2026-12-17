@@ -200,7 +200,7 @@
 
     .hero-card {
       justify-self: end;
-      width: 220px;
+      width: clamp(220px, 24vw, 290px);
       aspect-ratio: 0.82;
       border: 1px solid var(--line);
       border-radius: 130px 130px 20px 20px;
@@ -214,12 +214,11 @@
       box-shadow: 0 28px 60px rgba(3, 11, 22, 0.25);
     }
 
-    .initials {
-      font-size: 5.5rem;
-      line-height: 1;
-      margin-bottom: 28px;
-      color: rgba(238, 246, 255, 0.92);
-      letter-spacing: -0.09em;
+    .hero-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 24%;
     }
 
     .section-heading {
@@ -463,10 +462,11 @@
       .hero {
         grid-template-columns: 1fr;
         min-height: auto;
+        gap: 36px;
       }
 
       .hero-card {
-        display: none;
+        justify-self: center;
       }
 
       .about-grid,
@@ -499,6 +499,10 @@
 
       h1 {
         font-size: 3.15rem;
+      }
+
+      .hero-card {
+        width: min(230px, 75vw);
       }
 
       .facts,
@@ -557,9 +561,9 @@
             <a class="button secondary" href="#experience">View experience</a>
           </div>
         </div>
-        <div class="hero-card" aria-label="Jonas Noel T. Matanguihan">
-          <div class="initials">JN</div>
-        </div>
+        <figure class="hero-card">
+          <img src="assets/jonas-noel-matanguihan.png" alt="Portrait of Jonas Noel T. Matanguihan wearing a suit and tie">
+        </figure>
       </section>
     </div>
 
